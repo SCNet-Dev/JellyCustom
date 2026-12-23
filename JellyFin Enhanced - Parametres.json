@@ -1,0 +1,180 @@
+{
+  "v": 1,
+  "kind": "je-media-tags-user",
+  "settings": {
+    "QualityTagsEnabled": true,
+    "GenreTagsEnabled": true,
+    "LanguageTagsEnabled": true,
+    "RatingTagsEnabled": true,
+    "AgeRatingTagsEnabled": true,
+    "StatusTagsEnabled": false,
+    "AwardsTagsEnabled": false,
+    "LogoTagsEnabled": false,
+    "CustomTagsEnabled": false,
+    "PeopleTagsEnabled": false,
+    "TagsHideOnHover": false,
+    "UseNativePosterTags": null,
+    "ShowResolutionTag": true,
+    "ShowSourceTag": false,
+    "ShowEditionTag": false,
+    "ShowLowQualitySourceTag": null,
+    "ShowDynamicRangeTag": false,
+    "ShowSpecialFormatTag": false,
+    "ShowVideoCodecTag": false,
+    "ShowAudioInfoTag": false,
+    "ShowRuntimeTag": null,
+    "ShowAspectRatioTag": null,
+    "ShowFrameRateTag": null,
+    "ShowVersionsTag": false,
+    "RuntimeTagOrder": null,
+    "AspectRatioTagOrder": null,
+    "FrameRateTagOrder": null,
+    "VersionsTagOrder": null,
+    "QualityAudioDisplayMode": null,
+    "QualityVideoCodecDisplayMode": null,
+    "QualityHdrDisplayMode": null,
+    "QualityMinimumResolution": null,
+    "QualityHideSdr": null,
+    "ResolutionTagOrder": 1,
+    "SourceTagOrder": 2,
+    "DynamicRangeTagOrder": 3,
+    "SpecialFormatTagOrder": 4,
+    "VideoCodecTagOrder": 5,
+    "AudioInfoTagOrder": 6,
+    "EditionTagOrder": null,
+    "QualityTagsPreferredAudioLanguage": "",
+    "SeriesQualityAggregation": null,
+    "RatingTagsOnMovies": true,
+    "RatingTagsOnSeries": true,
+    "RatingTagsOnSeasons": true,
+    "RatingTagsOnEpisodes": true,
+    "RatingTagsOnContinueWatching": true,
+    "RatingTagsOnNextUp": true,
+    "RatingTagsShowCommunity": true,
+    "RatingTagsShowCritic": true,
+    "RatingTagsSources": [
+      "community"
+    ],
+    "RatingTagsMinScore": 0,
+    "RatingTagsColorByScore": false,
+    "LanguageTagsShowAudio": true,
+    "LanguageTagsShowSubtitles": false,
+    "LanguageTagsStyle": "flags",
+    "LanguageTagsCountBadge": "off",
+    "LanguageTagsPriority": null,
+    "LanguageTagsPriorityStrict": null,
+    "StatusTagsJustAdded": true,
+    "StatusTagsNewRelease": true,
+    "StatusTagsTrending": true,
+    "StatusTagsSchedule": true,
+    "StatusTagsMilestones": true,
+    "StatusTagsSeriesStatus": false,
+    "StatusTagsScenes": false,
+    "StatusTagsLeaving": false,
+    "StatusTagsDirectPlay": false,
+    "QualityTagsPosition": "bottom-center",
+    "GenreTagsPosition": "top-right",
+    "LanguageTagsPosition": "bottom-right",
+    "RatingTagsPosition": "top-left",
+    "AgeRatingTagsPosition": "top-left",
+    "StatusTagsPosition": "top-right",
+    "AwardsTagsPosition": "top-left",
+    "LogoTagsPosition": "bottom-left",
+    "CustomTagsPosition": "top-left",
+    "TagLayout": "corners",
+    "TagLayoutSettingsVersion": 1,
+    "TagLayouts": {
+      "Corners": {
+        "Groups": [
+          {
+            "Group": "custom",
+            "Slot": "tl"
+          },
+          {
+            "Group": "status",
+            "Slot": "tr"
+          },
+          {
+            "Group": "quality",
+            "Slot": "bc"
+          },
+          {
+            "Group": "language",
+            "Slot": "br"
+          },
+          {
+            "Group": "rating",
+            "Slot": "tl"
+          },
+          {
+            "Group": "ageRating",
+            "Slot": "tl"
+          }
+        ]
+      },
+      "Bands": {
+        "Groups": [
+          {
+            "Group": "quality",
+            "Slot": "top"
+          }
+        ]
+      },
+      "Caption": {
+        "Groups": [
+          {
+            "Group": "status",
+            "Slot": "caption"
+          },
+          {
+            "Group": "ageRating",
+            "Slot": "caption"
+          },
+          {
+            "Group": "quality",
+            "Slot": "poster"
+          },
+          {
+            "Group": "rating",
+            "Slot": "poster"
+          },
+          {
+            "Group": "genre",
+            "Slot": "caption"
+          }
+        ]
+      },
+      "Summary": null,
+      "Minimal": {
+        "Groups": [
+          {
+            "Group": "quality",
+            "Slot": "dots"
+          }
+        ]
+      }
+    },
+    "TagGroupOrder": null,
+    "TagGroupCaps": {
+      "Quality": 0,
+      "Genre": 3,
+      "Language": 1,
+      "Rating": 0,
+      "AgeRating": 1,
+      "Status": 1,
+      "Awards": 2,
+      "Logos": 0,
+      "Custom": 3
+    },
+    "TagGroupScopes": null,
+    "TagLabelDensity": "full",
+    "TagScale": "default",
+    "TagGap": "default",
+    "TagEdgeSpacing": "default",
+    "TagShapeOverrides": {
+      "Landscape": null,
+      "List": null
+    },
+    "TagStylePreset": null
+  }
+}
